@@ -1,0 +1,4149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Celebrity Gourmet Podcast | Women in Bakery & Food Business</title>
+    <meta name="description" content="Join Odette D’Aniello, founder and CEO of Celebrity Gourmet Ventures Inc., for inspiring conversations with women in the specialty bakery and dessert industry.">
+    <meta name="theme-color" content="#FFF8FA">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Gothic+A1:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paper: "#FFF8FA",
+                        blush: "#F9E8EF",
+                        rose: "#F1D3E2",
+                        mauve: "#C49AB6",
+                        plum: "#38243D",
+                        bodytext: "#594653",
+                        muted: "#796675",
+                        primary: "#602BB6",
+                        "primary-dark": "#492178",
+                        accent: "#B32E6E",
+                        lavender: "#E9DDF5",
+                        line: "#EBD8E3"
+                    },
+                    fontFamily: {
+                        display: [
+                            "Cormorant Garamond",
+                            "Georgia",
+                            "serif"
+                        ],
+                        body: [
+                            "Gothic A1",
+                            "Arial",
+                            "sans-serif"
+                        ]
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+
+        /* =========================================
+           01. DESIGN SYSTEM
+        ========================================= */
+
+        :root {
+            --background: #FFF8FA;
+            --blush: #F9E8EF;
+            --rose: #F1D3E2;
+            --mauve: #C49AB6;
+            --lavender: #E9DDF5;
+
+            --heading: #38243D;
+            --text: #594653;
+            --muted: #796675;
+
+            --primary: #602BB6;
+            --primary-dark: #492178;
+            --accent: #B32E6E;
+
+            --border: #EBD8E3;
+
+            --gradient-blush: linear-gradient(
+                135deg,
+                #FFF8FA 0%,
+                #F9E8EF 55%,
+                #E9DDF5 100%
+            );
+
+            --gradient-purple: linear-gradient(
+                135deg,
+                #492178 0%,
+                #602BB6 55%,
+                #8053B5 100%
+            );
+
+            --gradient-brand: linear-gradient(
+                135deg,
+                #602BB6 0%,
+                #8951A8 55%,
+                #B32E6E 100%
+            );
+        }
+
+
+        /* =========================================
+           02. GLOBAL STYLES
+        ========================================= */
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 110px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: "Gothic A1", Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .wordmark {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            color: var(--heading);
+        }
+
+        ::selection {
+            background: var(--rose);
+            color: var(--heading);
+        }
+
+        .container-custom {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding-left: 32px;
+            padding-right: 32px;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .section-heading {
+            font-size: clamp(44px, 5vw, 74px);
+            font-weight: 500;
+            line-height: 1.02;
+            letter-spacing: -0.025em;
+        }
+
+        .section-description {
+            font-size: 15px;
+            line-height: 1.95;
+            color: var(--text);
+        }
+
+        .decorative-line {
+            width: 45px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+
+        /* =========================================
+           03. BUTTONS
+        ========================================= */
+
+        .primary-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 28px;
+            background: var(--gradient-purple);
+            background-size: 180% 180%;
+            border: 1px solid transparent;
+            border-radius: 4px;
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .primary-button:hover {
+            background-position: right center;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(96, 43, 182, 0.18);
+        }
+
+        .secondary-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 26px;
+            border: 1px solid var(--mauve);
+            border-radius: 4px;
+            color: var(--heading);
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.25s ease;
+        }
+
+        .secondary-button:hover {
+            background: var(--heading);
+            border-color: var(--heading);
+            color: white;
+        }
+
+        .text-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--heading);
+            font-size: 13px;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+
+        .text-link:hover {
+            color: var(--accent);
+        }
+
+
+        /* =========================================
+           04. HEADER & NAVIGATION
+        ========================================= */
+
+        .announcement-bar {
+            background: var(--gradient-purple);
+            color: white;
+        }
+
+        .site-header {
+            background: rgba(255, 248, 250, 0.96);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-link {
+            position: relative;
+            color: var(--heading);
+            transition: color 0.2s ease;
+        }
+
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            bottom: -7px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--accent);
+            transition: width 0.25s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+
+        /* =========================================
+           05. ANIMATED HERO
+        ========================================= */
+
+        .hero-section {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: linear-gradient(
+                120deg,
+                #FFF5F8 0%,
+                #F9E8EF 40%,
+                #F1D3E2 70%,
+                #E9DDF5 100%
+            );
+        }
+
+        .hero-animated-background {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .hero-aurora {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(75px);
+            pointer-events: none;
+            will-change: transform;
+        }
+
+        .aurora-one {
+            width: 75%;
+            height: 100%;
+            top: -35%;
+            left: -20%;
+            background: radial-gradient(
+                ellipse at center,
+                rgba(238, 141, 198, 0.45) 0%,
+                rgba(241, 179, 209, 0.25) 45%,
+                transparent 75%
+            );
+            animation: auroraFlowOne 18s ease-in-out infinite alternate;
+        }
+
+        .aurora-two {
+            width: 85%;
+            height: 110%;
+            bottom: -45%;
+            right: -25%;
+            background: radial-gradient(
+                ellipse at center,
+                rgba(149, 93, 241, 0.38) 0%,
+                rgba(145, 102, 198, 0.25) 45%,
+                transparent 75%
+            );
+            animation: auroraFlowTwo 22s ease-in-out infinite alternate;
+        }
+
+        .aurora-three {
+            width: 65%;
+            height: 90%;
+            top: 10%;
+            left: 20%;
+            background: radial-gradient(
+                ellipse at center,
+                rgba(249, 200, 220, 0.65) 0%,
+                rgba(249, 232, 239, 0.30) 50%,
+                transparent 80%
+            );
+            animation: auroraFlowThree 26s ease-in-out infinite alternate;
+        }
+
+        .aurora-four {
+            width: 60%;
+            height: 80%;
+            top: -30%;
+            right: -15%;
+            background: radial-gradient(
+                ellipse at center,
+                rgba(96, 43, 182, 0.18) 0%,
+                rgba(196, 154, 182, 0.18) 45%,
+                transparent 75%
+            );
+            animation: auroraFlowFour 30s ease-in-out infinite alternate;
+        }
+
+        @keyframes auroraFlowOne {
+            0% {
+                transform: translate(-5%, -5%) rotate(-15deg) scale(1);
+            }
+            50% {
+                transform: translate(15%, 10%) rotate(5deg) scale(1.15);
+            }
+            100% {
+                transform: translate(25%, 20%) rotate(15deg) scale(1.25);
+            }
+        }
+
+        @keyframes auroraFlowTwo {
+            0% {
+                transform: translate(5%, 10%) rotate(10deg) scale(1);
+            }
+            50% {
+                transform: translate(-15%, -10%) rotate(-5deg) scale(1.1);
+            }
+            100% {
+                transform: translate(-25%, -20%) rotate(-20deg) scale(1.2);
+            }
+        }
+
+        @keyframes auroraFlowThree {
+            from {
+                transform: translate(-10%, 5%) scale(0.95);
+            }
+            to {
+                transform: translate(20%, -15%) scale(1.25);
+            }
+        }
+
+        @keyframes auroraFlowFour {
+            from {
+                transform: translate(10%, -10%) rotate(0deg);
+            }
+            to {
+                transform: translate(-20%, 25%) rotate(30deg);
+            }
+        }
+
+
+        /* Decorative Curves */
+
+        .hero-orbit {
+            position: absolute;
+            border: 1px solid rgba(255, 255, 255, 0.55);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .orbit-one {
+            width: 850px;
+            height: 850px;
+            top: -450px;
+            right: -300px;
+            animation: orbitDrift 28s ease-in-out infinite alternate;
+        }
+
+        .orbit-two {
+            width: 750px;
+            height: 750px;
+            bottom: -500px;
+            left: -300px;
+            animation: orbitDrift 32s ease-in-out infinite alternate-reverse;
+        }
+
+        .orbit-three {
+            width: 950px;
+            height: 950px;
+            top: -480px;
+            right: -380px;
+            border-color: rgba(196, 154, 182, 0.25);
+            animation: orbitDrift 35s ease-in-out infinite alternate;
+        }
+
+        @keyframes orbitDrift {
+            from {
+                transform: translate(0, 0) scale(1);
+            }
+            to {
+                transform: translate(-40px, 45px) scale(1.08);
+            }
+        }
+
+
+        /* Floating Light Particles */
+
+        .hero-particles {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+        }
+
+        .hero-particles span {
+            position: absolute;
+            top: var(--y);
+            left: var(--x);
+            width: var(--size, 5px);
+            height: var(--size, 5px);
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow:
+                0 0 10px rgba(255, 255, 255, 0.85),
+                0 0 22px rgba(255, 220, 240, 0.65);
+            animation: floatingLight 9s ease-in-out infinite alternate;
+            animation-delay: var(--delay, 0s);
+            will-change: transform, opacity;
+        }
+
+        @keyframes floatingLight {
+            0% {
+                opacity: 0.15;
+                transform: translate3d(0, 15px, 0) scale(0.7);
+            }
+            50% {
+                opacity: 0.8;
+            }
+            100% {
+                opacity: 0.35;
+                transform: translate3d(18px, -35px, 0) scale(1.15);
+            }
+        }
+
+        .hero-background-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(255, 248, 250, 0.45) 0%,
+                rgba(255, 248, 250, 0.20) 45%,
+                transparent 100%
+            );
+        }
+
+
+        /* Hero Typography */
+
+        .hero-heading {
+            font-size: clamp(52px, 5.8vw, 86px);
+            font-weight: 500;
+            line-height: 0.98;
+            letter-spacing: -0.035em;
+        }
+
+        .hero-tagline {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: clamp(30px, 3vw, 44px);
+            font-weight: 500;
+            line-height: 1.1;
+            color: var(--heading);
+        }
+
+        .host-credentials {
+            border-left: 2px solid var(--mauve);
+            padding-left: 20px;
+        }
+
+
+        /* Hero Portrait */
+
+        .hero-image-frame {
+            position: relative;
+            padding: 10px;
+            border: 1px solid var(--mauve);
+            border-radius: 48% 48% 4px 4px;
+            box-shadow:
+                0 15px 50px rgba(96, 43, 182, 0.06),
+                0 0 60px rgba(255, 255, 255, 0.25);
+        }
+
+        .hero-image {
+            display: block;
+            width: 100%;
+            height: 590px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 48% 48% 3px 3px;
+            background: var(--rose);
+        }
+
+        .hero-image-label {
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 50px);
+            max-width: 340px;
+            padding: 20px;
+            background: var(--background);
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(56, 36, 61, 0.08);
+        }
+
+
+        /* Hero Entrance Animations */
+
+        .hero-reveal {
+            animation: heroFadeUp 1.2s
+                cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        .reveal-one {
+            animation-delay: 0.1s;
+        }
+
+        .reveal-two {
+            animation-delay: 0.25s;
+        }
+
+        .reveal-three {
+            animation-delay: 0.4s;
+        }
+
+        .reveal-four {
+            animation-delay: 0.55s;
+        }
+
+        @keyframes heroFadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-portrait-reveal {
+            animation: portraitReveal 1.6s
+                cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+        }
+
+        @keyframes portraitReveal {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.97);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .hero-motion-paused .hero-aurora,
+        .hero-motion-paused .hero-orbit,
+        .hero-motion-paused .hero-particles span {
+            animation-play-state: paused;
+        }
+
+        .motion-toggle {
+            position: absolute;
+            right: 18px;
+            bottom: 18px;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            border: 1px solid var(--mauve);
+            border-radius: 50%;
+            color: var(--heading);
+            background: rgba(255, 248, 250, 0.8);
+        }
+
+
+        /* =========================================
+           06. LISTENING PLATFORMS
+        ========================================= */
+
+        .platform-section {
+            background: var(--rose);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .platform-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--heading);
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .platform-button:hover {
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+
+        /* =========================================
+           07. FEATURED EPISODE
+        ========================================= */
+
+        .featured-image {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            background: var(--rose);
+            border-radius: 4px;
+        }
+
+        .play-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 58px;
+            height: 58px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: var(--gradient-purple);
+            color: white;
+            transition: all 0.25s ease;
+        }
+
+        .play-button:hover {
+            transform: scale(1.06);
+            box-shadow: 0 8px 24px rgba(96, 43, 182, 0.2);
+        }
+
+
+        /* =========================================
+           08. EPISODE & PRESS CARDS
+        ========================================= */
+
+        .episode-card,
+        .press-card {
+            display: flex;
+            flex-direction: column;
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            overflow: hidden;
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .episode-card:hover,
+        .press-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(179, 46, 110, 0.08);
+        }
+
+        .card-image-wrapper {
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-image {
+            display: block;
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background: var(--rose);
+            transition: transform 0.5s ease;
+        }
+
+        .episode-card:hover .card-image,
+        .press-card:hover .card-image {
+            transform: scale(1.04);
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            padding: 30px;
+        }
+
+        .card-title {
+            font-size: 38px;
+            font-weight: 500;
+            line-height: 1.05;
+        }
+
+        .filter-button {
+            padding: 10px 22px;
+            border: 1px solid var(--mauve);
+            border-radius: 3px;
+            color: var(--heading);
+            font-size: 12px;
+            transition: all 0.25s ease;
+        }
+
+        .filter-button:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .filter-button.active {
+            background: var(--gradient-purple);
+            border-color: transparent;
+            color: white;
+        }
+
+
+        /* =========================================
+           09. ABOUT ODETTE
+        ========================================= */
+
+        .about-section {
+            background: var(--background);
+        }
+
+        .about-image {
+            position: relative;
+            width: 100%;
+            height: 570px;
+            object-fit: cover;
+            background: var(--rose);
+            border-radius: 4px;
+        }
+
+        .about-image-frame {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 90%;
+            height: 90%;
+            border: 1px solid var(--mauve);
+            pointer-events: none;
+        }
+
+        .credential-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .credential-icon {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--rose);
+            color: var(--accent);
+        }
+
+
+        /* =========================================
+           10. FEATURED COMPANIES SLIDER
+        ========================================= */
+
+        .brands-section {
+            background: var(--gradient-blush);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .brand-slider {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .brand-slider-viewport {
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            background: var(--background);
+            box-shadow: 0 15px 50px rgba(56, 36, 61, 0.05);
+            touch-action: pan-y;
+        }
+
+        .brand-slider-track {
+            display: flex;
+            align-items: stretch;
+            transition: transform 0.65s
+                cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .brand-slide {
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            flex: 0 0 100%;
+            min-width: 0;
+            background: var(--background);
+        }
+
+        .brand-slide-media {
+            position: relative;
+            min-height: 520px;
+            overflow: hidden;
+            background: var(--rose);
+        }
+
+        .brand-slide-media img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            user-select: none;
+            transition: transform 0.8s ease;
+        }
+
+        .brand-slide:hover .brand-slide-media img {
+            transform: scale(1.025);
+        }
+
+        .brand-slide-label {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            padding: 13px 18px;
+            background: var(--background);
+            color: var(--accent);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .brand-slide-content {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-width: 0;
+            padding: 65px 55px;
+            background: linear-gradient(
+                145deg,
+                #FFF8FA 0%,
+                #FFF8FA 50%,
+                #F9E8EF 100%
+            );
+        }
+
+        .brand-slide-number {
+            position: absolute;
+            top: 25px;
+            right: 30px;
+            color: var(--muted);
+            font-size: 12px;
+            letter-spacing: 0.12em;
+        }
+
+        .brand-slide-title {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: clamp(48px, 5vw, 76px);
+            font-weight: 500;
+            line-height: 0.95;
+            letter-spacing: -0.025em;
+            color: var(--heading);
+        }
+
+        .brand-slider-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 35px;
+            margin-top: 30px;
+        }
+
+        .brand-slider-arrow {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border: 1px solid var(--mauve);
+            border-radius: 50%;
+            color: var(--heading);
+            background: transparent;
+            transition: all 0.25s ease;
+        }
+
+        .brand-slider-arrow:hover {
+            background: var(--gradient-purple);
+            border-color: transparent;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .brand-slider-dots {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .brand-slider-dot {
+            width: 24px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            transition: width 0.3s ease;
+        }
+
+        .brand-slider-dot::after {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 20px;
+            background: var(--mauve);
+            transition: all 0.3s ease;
+        }
+
+        .brand-slider-dot.active {
+            width: 32px;
+        }
+
+        .brand-slider-dot.active::after {
+            width: 30px;
+            background: var(--gradient-purple);
+        }
+
+        .brand-slider-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px 35px;
+            margin-top: 25px;
+        }
+
+        .brand-slider-tab {
+            position: relative;
+            padding: 10px 0;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--muted);
+            transition: color 0.25s ease;
+        }
+
+        .brand-slider-tab::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .brand-slider-tab:hover,
+        .brand-slider-tab.active {
+            color: var(--primary);
+        }
+
+        .brand-slider-tab.active::after {
+            width: 100%;
+        }
+
+
+        /* =========================================
+           11. PRESS & MEDIA
+        ========================================= */
+
+        .press-section {
+            background: var(--background);
+        }
+
+        .press-feature {
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            background: var(--blush);
+        }
+
+        .press-feature-image {
+            width: 100%;
+            height: 100%;
+            min-height: 360px;
+            object-fit: cover;
+            background: var(--rose);
+        }
+
+        .press-publication {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 25px;
+            font-weight: 600;
+            color: var(--heading);
+        }
+
+
+        /* =========================================
+           12. NEWSLETTER
+        ========================================= */
+
+        .newsletter-section {
+            position: relative;
+            overflow: hidden;
+            background: var(--gradient-purple);
+            color: white;
+        }
+
+        .newsletter-section h2 {
+            color: white;
+        }
+
+        .newsletter-decoration {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .newsletter-input {
+            width: 100%;
+            min-width: 0;
+            padding: 17px 20px;
+            background: var(--background);
+            border: 1px solid transparent;
+            border-radius: 4px;
+            color: var(--heading);
+            font-size: 13px;
+        }
+
+        .newsletter-input::placeholder {
+            color: var(--muted);
+        }
+
+        .newsletter-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 17px 28px;
+            background: var(--rose);
+            color: var(--heading);
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: all 0.25s ease;
+        }
+
+        .newsletter-button:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+
+        /* =========================================
+           13. FOOTER
+        ========================================= */
+
+        .footer-section {
+            background: var(--heading);
+            color: white;
+        }
+
+        .footer-section .wordmark {
+            color: var(--background);
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.75);
+            transition: color 0.2s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--rose);
+        }
+
+        .social-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 50%;
+            color: white;
+            transition: all 0.25s ease;
+        }
+
+        .social-button:hover {
+            background: var(--rose);
+            border-color: var(--rose);
+            color: var(--heading);
+        }
+
+
+        /* =========================================
+           14. PREVIEW MODAL
+        ========================================= */
+
+        dialog {
+            position: fixed;
+            inset: 0;
+            margin: auto;
+            padding: 32px;
+            width: 480px;
+            max-width: calc(100% - 32px);
+            max-height: calc(100dvh - 32px);
+            overflow-y: auto;
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            box-shadow: 0 20px 60px rgba(56, 36, 61, 0.2);
+        }
+
+        dialog::backdrop {
+            background: rgba(56, 36, 61, 0.55);
+            backdrop-filter: blur(5px);
+        }
+
+
+        /* =========================================
+           15. ACCESSIBILITY
+        ========================================= */
+
+        [hidden] {
+            display: none !important;
+        }
+
+        button:focus-visible,
+        a:focus-visible,
+        input:focus-visible,
+        [tabindex]:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 4px;
+        }
+
+        .newsletter-section :focus-visible,
+        .footer-section :focus-visible {
+            outline-color: white;
+        }
+
+        .skip-link {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            z-index: 100;
+            padding: 12px 20px;
+            background: white;
+            color: var(--heading);
+            transform: translateY(-150%);
+        }
+
+        .skip-link:focus {
+            transform: translateY(0);
+        }
+
+
+        /* =========================================
+           16. TABLET RESPONSIVE
+        ========================================= */
+
+        @media (max-width: 1023px) {
+
+            .hero-image {
+                height: 490px;
+            }
+
+            .about-image {
+                height: 470px;
+            }
+
+            .featured-image {
+                height: 400px;
+            }
+
+            .brand-slide-media {
+                min-height: 470px;
+            }
+
+            .brand-slide-content {
+                padding: 60px 35px 40px;
+            }
+
+            .brand-slide-title {
+                font-size: 54px;
+            }
+        }
+
+
+        /* =========================================
+           17. MOBILE RESPONSIVE
+        ========================================= */
+
+        @media (max-width: 767px) {
+
+            .container-custom {
+                padding-left: 22px;
+                padding-right: 22px;
+            }
+
+            .hero-heading {
+                font-size: clamp(48px, 11vw, 70px);
+            }
+
+            .hero-image {
+                height: 440px;
+            }
+
+            .hero-aurora {
+                filter: blur(50px);
+            }
+
+            .aurora-one {
+                width: 110%;
+                height: 65%;
+                left: -40%;
+            }
+
+            .aurora-two {
+                width: 120%;
+                height: 75%;
+                right: -40%;
+            }
+
+            .aurora-three {
+                width: 100%;
+                height: 60%;
+                left: 0;
+            }
+
+            .hero-background-overlay {
+                background: linear-gradient(
+                    180deg,
+                    rgba(255, 248, 250, 0.45) 0%,
+                    rgba(255, 248, 250, 0.15) 50%,
+                    transparent 100%
+                );
+            }
+
+            .hero-particles span:nth-child(n+7) {
+                display: none;
+            }
+
+            .hero-orbit {
+                opacity: 0.5;
+            }
+
+            .orbit-three,
+            .aurora-four {
+                display: none;
+            }
+
+            .about-image {
+                height: 420px;
+            }
+
+            .featured-image {
+                height: 330px;
+            }
+
+            .card-image {
+                height: 250px;
+            }
+
+            .card-content {
+                padding: 24px;
+            }
+
+            .press-feature-image {
+                min-height: 260px;
+                max-height: 320px;
+            }
+
+            .platform-button {
+                font-size: 13px;
+            }
+
+            .brand-slide {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto 1fr;
+            }
+
+            .brand-slide-media {
+                min-height: 260px;
+                aspect-ratio: 4 / 3;
+            }
+
+            .brand-slide-content {
+                padding: 65px 28px 35px;
+                justify-content: flex-start;
+            }
+
+            .brand-slide-title {
+                font-size: clamp(46px, 10vw, 60px);
+            }
+
+            .brand-slide-label {
+                top: 15px;
+                left: 15px;
+                font-size: 9px;
+                padding: 10px 14px;
+            }
+
+            .brand-slider-controls {
+                gap: 25px;
+                margin-top: 24px;
+            }
+
+            .brand-slider-tabs {
+                gap: 8px 20px;
+            }
+
+            .brand-slider-tab {
+                font-size: 11px;
+            }
+
+            .primary-button,
+            .secondary-button {
+                padding: 14px 20px;
+            }
+        }
+
+
+        /* =========================================
+           18. REDUCED MOTION
+        ========================================= */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                transition: none !important;
+                animation: none !important;
+            }
+
+            .hero-reveal,
+            .hero-portrait-reveal {
+                opacity: 1;
+                transform: none;
+            }
+
+            .hero-particles,
+            .motion-toggle {
+                display: none;
+            }
+
+            .hero-aurora {
+                will-change: auto;
+            }
+        }
+
+    </style>
+</head>
+
+<body class="font-body">
+
+    <a href="#mainContent" class="skip-link">
+        Skip to content
+    </a>
+
+
+    <!-- =========================================
+         ANNOUNCEMENT BAR
+    ========================================= -->
+
+    <div class="announcement-bar text-center px-4 py-3">
+
+        <p class="eyebrow">
+            A New Chapter Is Coming
+            &nbsp;·&nbsp;
+            The Celebrity Gourmet Podcast
+        </p>
+
+    </div>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================= -->
+
+    <header class="site-header sticky top-0 z-50">
+
+        <div class="container-custom flex items-center justify-between py-5">
+
+            <!-- Logo -->
+
+            <a href="#home" aria-label="Celebrity Gourmet Podcast homepage">
+
+                <div class="wordmark text-[29px] lg:text-[36px] font-semibold leading-none">
+                    Celebrity Gourmet
+                </div>
+
+                <div class="flex items-center justify-center gap-3 mt-2">
+
+                    <span class="w-6 h-px bg-mauve"></span>
+
+                    <span class="eyebrow text-accent">
+                        The Podcast
+                    </span>
+
+                    <span class="w-6 h-px bg-mauve"></span>
+
+                </div>
+
+            </a>
+
+
+            <!-- Desktop Navigation -->
+
+            <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm"
+                 aria-label="Main navigation">
+
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#episodes" class="nav-link">Episodes</a>
+                <a href="#about" class="nav-link">About Odette</a>
+                <a href="#brands" class="nav-link">Our Brands</a>
+                <a href="#press" class="nav-link">Press</a>
+
+                <a href="#subscribe" class="primary-button">
+                    Subscribe
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+
+            </nav>
+
+
+            <!-- Mobile Menu -->
+
+            <button id="menuButton"
+                    type="button"
+                    class="lg:hidden text-plum p-2"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="mobileMenu">
+
+                <i data-lucide="menu" class="w-7 h-7"></i>
+
+            </button>
+
+        </div>
+
+        <nav id="mobileMenu"
+             class="container-custom lg:hidden flex flex-col gap-5 pb-6 text-plum text-sm"
+             aria-label="Mobile navigation"
+             hidden>
+
+            <a href="#home">Home</a>
+            <a href="#episodes">Episodes</a>
+            <a href="#about">About Odette</a>
+            <a href="#brands">Our Brands</a>
+            <a href="#press">Press</a>
+            <a href="#subscribe" class="primary-button">Subscribe</a>
+
+        </nav>
+
+    </header>
+
+
+    <main id="mainContent">
+
+        <!-- =========================================
+             ANIMATED HERO SECTION
+        ========================================= -->
+
+        <section id="home" class="hero-section">
+
+            <!-- Animated Background -->
+
+            <div class="hero-animated-background" aria-hidden="true">
+
+                <div class="hero-aurora aurora-one"></div>
+                <div class="hero-aurora aurora-two"></div>
+                <div class="hero-aurora aurora-three"></div>
+                <div class="hero-aurora aurora-four"></div>
+
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-orbit orbit-three"></div>
+
+                <div class="hero-particles">
+
+                    <span style="--x:8%;--y:12%;--delay:-2s"></span>
+                    <span style="--x:18%;--y:25%;--delay:-5s;--size:3px"></span>
+                    <span style="--x:10%;--y:75%;--delay:-3s"></span>
+                    <span style="--x:45%;--y:8%;--delay:-6s"></span>
+                    <span style="--x:48%;--y:55%;--delay:-1s;--size:4px"></span>
+                    <span style="--x:35%;--y:90%;--delay:-7s"></span>
+                    <span style="--x:75%;--y:15%;--delay:-4s"></span>
+                    <span style="--x:94%;--y:40%;--delay:-2s"></span>
+                    <span style="--x:92%;--y:80%;--delay:-6s;--size:4px"></span>
+                    <span style="--x:68%;--y:88%;--delay:-3s"></span>
+                    <span style="--x:58%;--y:45%;--delay:-8s;--size:3px"></span>
+                    <span style="--x:92%;--y:6%;--delay:-5s"></span>
+
+                </div>
+
+                <div class="hero-background-overlay"></div>
+
+            </div>
+
+
+            <!-- Hero Content -->
+
+            <div class="container-custom relative z-10 grid lg:grid-cols-2 items-center gap-12 xl:gap-24 py-16 md:py-24 lg:py-28">
+
+                <div class="hero-copy">
+
+                    <h1 class="hero-heading hero-reveal reveal-one">
+
+                        Celebrity Gourmet Podcast
+
+                        <span class="hero-tagline block italic mt-5">
+
+                            Inspiring Stories from Women
+                            in the Bakery Industry
+
+                        </span>
+
+                    </h1>
+
+                    <p class="section-description max-w-lg mt-7 hero-reveal reveal-two">
+
+                        Celebrating the women, stories, and entrepreneurial
+                        journeys behind the specialty bakery and dessert
+                        industry. A space to learn, connect, and indulge
+                        in life's sweetest moments.
+
+                    </p>
+
+
+                    <!-- Host Credentials -->
+
+                    <div class="host-credentials mt-8 hero-reveal reveal-three">
+
+                        <p class="font-display text-3xl text-plum font-semibold">
+                            by Odette D’Aniello
+                        </p>
+
+                        <p class="text-sm text-bodytext font-semibold mt-2">
+                            Founder / CEO
+                        </p>
+
+                        <p class="text-sm text-muted mt-1">
+                            Celebrity Gourmet Ventures Inc.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Hero CTAs -->
+
+                    <div class="flex flex-wrap items-center gap-5 mt-9 hero-reveal reveal-four">
+
+                        <a href="#episodes" class="primary-button">
+
+                            <i data-lucide="headphones" class="w-5 h-5"></i>
+
+                            Explore Episodes
+
+                        </a>
+
+                        <a href="#about" class="secondary-button">
+
+                            Meet Odette
+
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hero Portrait -->
+
+                <div class="relative max-w-[540px] w-full mx-auto hero-portrait-reveal">
+
+                    <div class="hero-image-frame">
+
+                        <!-- Replace with Odette's official portrait -->
+
+                        <img
+                            src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=85"
+                            alt="Podcast recording equipment"
+                            class="hero-image"
+                            fetchpriority="high"
+                        >
+
+                    </div>
+
+                    <div class="hero-image-label">
+
+                        <p class="font-display text-3xl font-semibold text-plum">
+                            Odette D’Aniello
+                        </p>
+
+                        <p class="eyebrow text-accent mt-2">
+                            Your Podcast Host
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Pause Background Animation -->
+
+            <button type="button"
+                    id="motionToggle"
+                    class="motion-toggle"
+                    aria-label="Pause background animation"
+                    title="Pause background animation">
+
+                <i data-lucide="pause" class="w-4 h-4"></i>
+
+            </button>
+
+        </section>
+
+
+        <!-- =========================================
+             LISTENING PLATFORMS
+        ========================================= -->
+
+        <section id="listen" class="platform-section">
+
+            <div class="container-custom flex flex-col lg:flex-row items-center justify-between gap-7 py-9">
+
+                <p class="eyebrow text-plum text-center lg:text-left">
+                    Listen on Your Favorite Platform
+                </p>
+
+                <div class="flex flex-wrap justify-center items-center gap-8 lg:gap-14">
+
+                    <button type="button"
+                            class="platform-button"
+                            data-platform="Spotify">
+
+                        <svg viewBox="0 0 24 24"
+                             class="w-7 h-7"
+                             fill="currentColor"
+                             aria-hidden="true">
+
+                            <path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.75.75 0 0 1-1.03.25c-2.82-1.72-6.37-2.11-10.55-1.15a.75.75 0 0 1-.34-1.46c4.57-1.05 8.5-.6 11.67 1.33.35.22.46.68.25 1.03zm1.47-3.27a.94.94 0 0 1-1.29.31c-3.23-1.99-8.15-2.57-11.97-1.41a.94.94 0 1 1-.55-1.8c4.37-1.33 9.8-.69 13.5 1.59.44.27.58.85.31 1.3zm.13-3.4C15.23 8.33 8.84 8.12 5.14 9.24a1.13 1.13 0 0 1-.66-2.16c4.25-1.29 11.3-1.04 15.77 1.61a1.13 1.13 0 0 1-1.15 1.94z"/>
+
+                        </svg>
+
+                        Spotify
+
+                    </button>
+
+                    <button type="button"
+                            class="platform-button"
+                            data-platform="Apple Podcasts">
+
+                        <i data-lucide="podcast" class="w-7 h-7"></i>
+
+                        Apple Podcasts
+
+                    </button>
+
+                    <button type="button"
+                            class="platform-button"
+                            data-platform="YouTube">
+
+                        <i data-lucide="youtube" class="w-7 h-7"></i>
+
+                        YouTube
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             FEATURED EPISODE
+        ========================================= -->
+
+        <section class="bg-paper">
+
+            <div class="container-custom py-20 md:py-28">
+
+                <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+                    <div class="relative">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=1200&q=85"
+                            alt="Artisan baked desserts"
+                            class="featured-image"
+                            loading="lazy"
+                        >
+
+                        <div class="absolute top-5 left-5 bg-paper px-5 py-3">
+
+                            <p class="eyebrow text-plum">
+                                Featured Episode
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div>
+
+                        <div class="flex items-center gap-3 mb-5">
+
+                            <span class="decorative-line"></span>
+
+                            <p class="eyebrow text-accent">
+                                In the Spotlight
+                            </p>
+
+                        </div>
+
+                        <h2 class="section-heading">
+
+                            Building a Family
+
+                            <em class="block font-normal">
+                                Bakery Empire
+                            </em>
+
+                        </h2>
+
+                        <p class="section-description mt-7">
+
+                            A conversation about growing a creative
+                            business, navigating challenges, and keeping
+                            family and purpose at its heart.
+
+                        </p>
+
+                        <div class="flex flex-wrap gap-3 mt-6">
+
+                            <span class="bg-blush border border-line text-accent text-xs px-3 py-2 rounded-sm">
+                                Entrepreneurship
+                            </span>
+
+                            <span class="bg-blush border border-line text-accent text-xs px-3 py-2 rounded-sm">
+                                Family Business
+                            </span>
+
+                        </div>
+
+                        <div class="flex items-center gap-4 mt-9">
+
+                            <button type="button"
+                                    class="play-button"
+                                    data-episode="Building a Family Bakery Empire"
+                                    aria-label="Preview featured episode">
+
+                                <i data-lucide="play" class="w-5 h-5 fill-current"></i>
+
+                            </button>
+
+                            <div>
+
+                                <p class="text-plum font-semibold text-sm">
+                                    Listen to the Episode
+                                </p>
+
+                                <p class="text-muted text-xs mt-2">
+                                    Sample Episode · Coming Soon
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div id="featuredWaveform"
+                             class="flex items-center gap-[3px] h-10 mt-8 opacity-60"
+                             aria-hidden="true">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PODCAST EPISODES
+        ========================================= -->
+
+        <section id="episodes"
+                 class="bg-blush border-y border-line py-20 md:py-28">
+
+            <div class="container-custom">
+
+                <div class="text-center max-w-3xl mx-auto mb-12">
+
+                    <p class="eyebrow text-accent mb-4">
+                        The Listening Room
+                    </p>
+
+                    <h2 class="section-heading">
+                        Conversations That Inspire
+                    </h2>
+
+                    <p class="section-description mt-5">
+
+                        Discover the stories, challenges, and successes
+                        of women shaping the specialty food,
+                        bakery, and dessert industry.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Category Filters -->
+
+                <div class="flex flex-wrap justify-center gap-3 mb-12">
+
+                    <button type="button"
+                            class="filter-button active"
+                            data-filter="All"
+                            aria-pressed="true">
+                        All Episodes
+                    </button>
+
+                    <button type="button"
+                            class="filter-button"
+                            data-filter="Business"
+                            aria-pressed="false">
+                        Business
+                    </button>
+
+                    <button type="button"
+                            class="filter-button"
+                            data-filter="Life"
+                            aria-pressed="false">
+                        Life & Growth
+                    </button>
+
+                    <button type="button"
+                            class="filter-button"
+                            data-filter="Food"
+                            aria-pressed="false">
+                        Food & Baking
+                    </button>
+
+                </div>
+
+
+                <!-- Episode Grid -->
+
+                <div id="episodeGrid"
+                     class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+                    <!-- Episode 01 -->
+
+                    <article class="episode-card" data-category="Life">
+
+                        <div class="card-image-wrapper">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=85"
+                                alt="Notebook and writing materials"
+                                class="card-image"
+                                loading="lazy"
+                            >
+
+                            <span class="absolute top-4 left-4 bg-paper text-plum text-[10px] tracking-widest uppercase px-3 py-2">
+                                Life & Growth
+                            </span>
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <p class="eyebrow text-accent">
+                                Sample Episode 01
+                            </p>
+
+                            <h3 class="card-title mt-4">
+                                Mindful Goal Setting
+                            </h3>
+
+                            <p class="text-bodytext text-sm leading-7 mt-4 mb-7">
+
+                                Finding clarity, purpose, and intention
+                                in our everyday decisions.
+
+                            </p>
+
+                            <div class="border-t border-line pt-5 mt-auto">
+
+                                <button type="button"
+                                        class="text-link"
+                                        data-episode="Mindful Goal Setting">
+
+                                    <i data-lucide="circle-play" class="w-6 h-6 text-primary"></i>
+
+                                    Preview Episode
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Episode 02 -->
+
+                    <article class="episode-card" data-category="Business">
+
+                        <div class="card-image-wrapper">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=85"
+                                alt="Business professionals collaborating"
+                                class="card-image"
+                                loading="lazy"
+                            >
+
+                            <span class="absolute top-4 left-4 bg-paper text-plum text-[10px] tracking-widest uppercase px-3 py-2">
+                                Business
+                            </span>
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <p class="eyebrow text-accent">
+                                Sample Episode 02
+                            </p>
+
+                            <h3 class="card-title mt-4">
+                                Fearless Leadership
+                            </h3>
+
+                            <p class="text-bodytext text-sm leading-7 mt-4 mb-7">
+
+                                Leading with confidence, embracing
+                                creativity, and making meaningful decisions.
+
+                            </p>
+
+                            <div class="border-t border-line pt-5 mt-auto">
+
+                                <button type="button"
+                                        class="text-link"
+                                        data-episode="Fearless Leadership">
+
+                                    <i data-lucide="circle-play" class="w-6 h-6 text-primary"></i>
+
+                                    Preview Episode
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Episode 03 -->
+
+                    <article class="episode-card" data-category="Food">
+
+                        <div class="card-image-wrapper">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=85"
+                                alt="Artisan cupcakes"
+                                class="card-image"
+                                loading="lazy"
+                            >
+
+                            <span class="absolute top-4 left-4 bg-paper text-plum text-[10px] tracking-widest uppercase px-3 py-2">
+                                Food & Baking
+                            </span>
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <p class="eyebrow text-accent">
+                                Sample Episode 03
+                            </p>
+
+                            <h3 class="card-title mt-4">
+                                Building Your Food Brand
+                            </h3>
+
+                            <p class="text-bodytext text-sm leading-7 mt-4 mb-7">
+
+                                Creating a memorable food business
+                                with authenticity, passion, and heart.
+
+                            </p>
+
+                            <div class="border-t border-line pt-5 mt-auto">
+
+                                <button type="button"
+                                        class="text-link"
+                                        data-episode="Building Your Food Brand">
+
+                                    <i data-lucide="circle-play" class="w-6 h-6 text-primary"></i>
+
+                                    Preview Episode
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p id="filterStatus"
+                   class="sr-only"
+                   role="status">
+                    Showing all episodes.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             ABOUT ODETTE
+        ========================================= -->
+
+        <section id="about" class="about-section">
+
+            <div class="container-custom py-20 md:py-28">
+
+                <div class="max-w-5xl mx-auto text-center mb-16">
+
+                    <p class="eyebrow text-accent mb-5">
+                        The Story Behind the Podcast
+                    </p>
+
+                    <h2 class="section-heading">
+
+                        Indulge in the Sweet Moments:
+
+                        <em class="block font-normal mt-3">
+
+                            Inspiring Stories from Specialty
+                            Bakery and Dessert Founders
+
+                        </em>
+
+                    </h2>
+
+                    <div class="w-12 h-px bg-mauve mx-auto mt-8"></div>
+
+                    <p class="section-description max-w-2xl mx-auto mt-7">
+
+                        Welcome to Celebrity Gourmet Podcast,
+                        where we highlight women in the bakery industry.
+
+                    </p>
+
+                </div>
+
+
+                <div class="grid lg:grid-cols-[0.85fr_1.15fr] gap-12 xl:gap-20 items-start">
+
+                    <!-- Host Image & Credentials -->
+
+                    <div>
+
+                        <div class="relative pl-3 pt-3">
+
+                            <div class="about-image-frame"></div>
+
+                            <!-- Replace with official host photography -->
+
+                            <img
+                                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=85"
+                                alt="Specialty food kitchen"
+                                class="about-image"
+                                loading="lazy"
+                            >
+
+                            <div class="absolute bottom-6 right-0 bg-rose px-6 py-4">
+
+                                <p class="font-display text-3xl font-semibold text-plum">
+                                    25+ Years
+                                </p>
+
+                                <p class="eyebrow text-accent mt-1">
+                                    Industry Experience
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Credentials -->
+
+                        <div class="mt-8">
+
+                            <div class="credential-item">
+
+                                <div class="credential-icon">
+
+                                    <i data-lucide="briefcase-business" class="w-5 h-5"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <p class="text-plum text-sm font-semibold">
+                                        Founder & CEO
+                                    </p>
+
+                                    <p class="text-muted text-xs leading-6 mt-1">
+                                        Celebrity Gourmet Ventures Inc.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="credential-item">
+
+                                <div class="credential-icon">
+
+                                    <i data-lucide="award" class="w-5 h-5"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <p class="text-plum text-sm font-semibold">
+                                        Certified Professional Coach
+                                    </p>
+
+                                    <p class="text-muted text-xs leading-6 mt-1">
+                                        Personal and professional growth
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="credential-item">
+
+                                <div class="credential-icon">
+
+                                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+
+                                </div>
+
+                                <p class="text-plum text-sm font-semibold">
+                                    Energy Leadership Master Practitioner
+                                </p>
+
+                            </div>
+
+                            <div class="credential-item">
+
+                                <div class="credential-icon">
+
+                                    <i data-lucide="chart-no-axes-combined" class="w-5 h-5"></i>
+
+                                </div>
+
+                                <p class="text-plum text-sm font-semibold">
+                                    Certified Food Finance Consultant
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Full Biography -->
+
+                    <div class="lg:pt-5">
+
+                        <p class="eyebrow text-accent mb-5">
+                            Meet Your Host
+                        </p>
+
+                        <h3 class="font-display text-5xl md:text-7xl font-medium leading-none">
+
+                            My name is
+
+                            <em class="block font-normal">
+                                Odette D’Aniello.
+                            </em>
+
+                        </h3>
+
+                        <div class="decorative-line my-8"></div>
+
+                        <p class="section-description">
+
+                            With over 25 years of experience in the
+                            specialty food industry, I am the founder
+                            and CEO of Celebrity Gourmet Ventures Inc.,
+                            under the brands
+
+                            <a href="https://celebritycakestudio.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="text-accent font-semibold underline underline-offset-4">
+                                Celebrity Cake Studio</a>,
+
+                            <a href="https://dragonflycakes.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="text-accent font-semibold underline underline-offset-4">
+                                Dragonfly Cakes®</a>,
+
+                            and
+
+                            <a href="https://himayagarden.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="text-accent font-semibold underline underline-offset-4">
+                                Himaya Garden</a>.
+
+                            We are a company that makes delicious
+                            and beautifully designed desserts for
+                            various occasions and markets.
+
+                        </p>
+
+                        <p class="section-description mt-6">
+
+                            I am also the host of Celebrity Gourmet Podcast,
+                            a show that features inspiring stories and
+                            insights from successful entrepreneurs and
+                            leaders in the food and beverage sector.
+
+                        </p>
+
+                        <p class="section-description mt-6">
+
+                            As a certified professional coach and
+                            energy leadership master practitioner,
+                            I am passionate about helping others
+                            achieve their personal and professional goals.
+
+                        </p>
+
+                        <p class="section-description mt-6">
+
+                            As a certified Food Finance Consultant,
+                            I look forward to sharing my knowledge
+                            and expertise in product design, brand
+                            development, go-to-market strategy, sales,
+                            event management, and team building.
+
+                        </p>
+
+                        <p class="section-description mt-6">
+
+                            Through my podcast and coaching services,
+                            I aim to empower, educate, and entertain
+                            my audience and clients with valuable
+                            and engaging content and guidance in the
+                            specialty food and events industry.
+
+                        </p>
+
+
+                        <!-- Mission Statement -->
+
+                        <div class="bg-blush border-l-2 border-mauve p-7 md:p-9 mt-9">
+
+                            <p class="font-display text-3xl md:text-4xl italic text-plum leading-tight">
+
+                                To empower, educate, and entertain
+                                through meaningful conversations.
+
+                            </p>
+
+                            <p class="eyebrow text-accent mt-5">
+                                Odette's Mission
+                            </p>
+
+                        </div>
+
+                        <a href="#brands" class="secondary-button mt-8">
+
+                            Discover My Brands
+
+                            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             FEATURED COMPANIES SLIDER
+        ========================================= -->
+
+        <section id="brands" class="brands-section">
+
+            <div class="container-custom py-20 md:py-28">
+
+                <div class="max-w-3xl mx-auto text-center mb-14">
+
+                    <p class="eyebrow text-accent mb-5">
+                        Celebrity Gourmet Ventures Inc.
+                    </p>
+
+                    <h2 class="section-heading">
+
+                        Three Brands.
+
+                        <em class="block font-normal">
+                            One Shared Passion.
+                        </em>
+
+                    </h2>
+
+                    <p class="section-description mt-6">
+
+                        Discover the businesses behind Odette's
+                        entrepreneurial journey — each bringing
+                        creativity, craftsmanship, and meaningful
+                        experiences to life.
+
+                    </p>
+
+                </div>
+
+
+                <div id="brandSlider"
+                     class="brand-slider"
+                     role="region"
+                     aria-roledescription="carousel"
+                     aria-label="Our featured companies"
+                     tabindex="0">
+
+                    <div class="brand-slider-viewport">
+
+                        <div id="brandSliderTrack"
+                             class="brand-slider-track">
+
+                            <!-- Company 01 -->
+
+                            <article class="brand-slide"
+                                     role="group"
+                                     aria-roledescription="slide"
+                                     aria-label="1 of 3">
+
+                                <div class="brand-slide-media">
+
+                                    <img
+                                        src="https://images.unsplash.com/photo-1535254973040-607b22d9e6f0?auto=format&fit=crop&w=1400&q=85"
+                                        alt="Beautifully decorated celebration cake"
+                                        loading="lazy"
+                                        draggable="false"
+                                    >
+
+                                    <span class="brand-slide-label">
+                                        Specialty Bakery
+                                    </span>
+
+                                </div>
+
+                                <div class="brand-slide-content">
+
+                                    <div class="brand-slide-number">
+                                        01 / 03
+                                    </div>
+
+                                    <p class="eyebrow text-accent mb-4">
+                                        Celebrating Life's Sweetest Moments
+                                    </p>
+
+                                    <h3 class="brand-slide-title">
+
+                                        Celebrity
+
+                                        <em class="block font-normal">
+                                            Cake Studio
+                                        </em>
+
+                                    </h3>
+
+                                    <div class="decorative-line my-7"></div>
+
+                                    <p class="section-description">
+
+                                        A family-owned specialty cake bakery
+                                        in Tacoma, Washington, creating
+                                        beautifully designed wedding cakes,
+                                        custom celebration cakes, and desserts
+                                        for life's sweetest occasions.
+
+                                    </p>
+
+                                    <div class="mt-8">
+
+                                        <a href="https://celebritycakestudio.com/"
+                                           target="_blank"
+                                           rel="noopener noreferrer"
+                                           class="primary-button">
+
+                                            Explore Celebrity Cake Studio
+
+                                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+
+                            <!-- Company 02 -->
+
+                            <article class="brand-slide"
+                                     role="group"
+                                     aria-roledescription="slide"
+                                     aria-label="2 of 3"
+                                     aria-hidden="true"
+                                     inert>
+
+                                <div class="brand-slide-media">
+
+                                    <img
+                                        src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1400&q=85"
+                                        alt="Assorted artisan desserts"
+                                        loading="lazy"
+                                        draggable="false"
+                                    >
+
+                                    <span class="brand-slide-label">
+                                        Artisan Desserts
+                                    </span>
+
+                                </div>
+
+                                <div class="brand-slide-content">
+
+                                    <div class="brand-slide-number">
+                                        02 / 03
+                                    </div>
+
+                                    <p class="eyebrow text-accent mb-4">
+                                        Little Bites of Happiness
+                                    </p>
+
+                                    <h3 class="brand-slide-title">
+
+                                        Dragonfly
+
+                                        <em class="block font-normal">
+                                            Cakes®
+                                        </em>
+
+                                    </h3>
+
+                                    <div class="decorative-line my-7"></div>
+
+                                    <p class="section-description">
+
+                                        Thoughtfully crafted specialty desserts
+                                        and cake tasting experiences, bringing
+                                        delicious flavors and beautifully
+                                        presented sweet moments to customers
+                                        and celebrations.
+
+                                    </p>
+
+                                    <div class="mt-8">
+
+                                        <a href="https://dragonflycakes.com/"
+                                           target="_blank"
+                                           rel="noopener noreferrer"
+                                           class="primary-button">
+
+                                            Explore Dragonfly Cakes®
+
+                                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+
+                            <!-- Company 03 -->
+
+                            <article class="brand-slide"
+                                     role="group"
+                                     aria-roledescription="slide"
+                                     aria-label="3 of 3"
+                                     aria-hidden="true"
+                                     inert>
+
+                                <div class="brand-slide-media">
+
+                                    <img
+                                        src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1400&q=85"
+                                        alt="Elegant event gathering space"
+                                        loading="lazy"
+                                        draggable="false"
+                                    >
+
+                                    <span class="brand-slide-label">
+                                        Events & Experiences
+                                    </span>
+
+                                </div>
+
+                                <div class="brand-slide-content">
+
+                                    <div class="brand-slide-number">
+                                        03 / 03
+                                    </div>
+
+                                    <p class="eyebrow text-accent mb-4">
+                                        A Place for Joyful Gatherings
+                                    </p>
+
+                                    <h3 class="brand-slide-title">
+
+                                        Himaya
+
+                                        <em class="block font-normal">
+                                            Garden
+                                        </em>
+
+                                    </h3>
+
+                                    <div class="decorative-line my-7"></div>
+
+                                    <p class="section-description">
+
+                                        A private garden venue designed for
+                                        joyful gatherings, intimate celebrations,
+                                        private high tea experiences, and
+                                        unforgettable events in a serene
+                                        and elegant setting.
+
+                                    </p>
+
+                                    <div class="mt-8">
+
+                                        <a href="https://himayagarden.com/"
+                                           target="_blank"
+                                           rel="noopener noreferrer"
+                                           class="primary-button">
+
+                                            Explore Himaya Garden
+
+                                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Slider Controls -->
+
+                    <div class="brand-slider-controls">
+
+                        <button type="button"
+                                id="brandPrev"
+                                class="brand-slider-arrow"
+                                aria-label="Previous company">
+
+                            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+
+                        </button>
+
+                        <div class="brand-slider-dots">
+
+                            <button type="button"
+                                    class="brand-slider-dot active"
+                                    data-brand-index="0"
+                                    aria-label="Show Celebrity Cake Studio"
+                                    aria-pressed="true">
+                            </button>
+
+                            <button type="button"
+                                    class="brand-slider-dot"
+                                    data-brand-index="1"
+                                    aria-label="Show Dragonfly Cakes"
+                                    aria-pressed="false">
+                            </button>
+
+                            <button type="button"
+                                    class="brand-slider-dot"
+                                    data-brand-index="2"
+                                    aria-label="Show Himaya Garden"
+                                    aria-pressed="false">
+                            </button>
+
+                        </div>
+
+                        <button type="button"
+                                id="brandNext"
+                                class="brand-slider-arrow"
+                                aria-label="Next company">
+
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- Company Navigation -->
+
+                    <div class="brand-slider-tabs">
+
+                        <button type="button"
+                                class="brand-slider-tab active"
+                                data-brand-index="0"
+                                aria-pressed="true">
+                            Celebrity Cake Studio
+                        </button>
+
+                        <button type="button"
+                                class="brand-slider-tab"
+                                data-brand-index="1"
+                                aria-pressed="false">
+                            Dragonfly Cakes®
+                        </button>
+
+                        <button type="button"
+                                class="brand-slider-tab"
+                                data-brand-index="2"
+                                aria-pressed="false">
+                            Himaya Garden
+                        </button>
+
+                    </div>
+
+                    <p id="brandSliderStatus"
+                       class="sr-only"
+                       aria-live="polite">
+
+                        Showing Celebrity Cake Studio, 1 of 3.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             EDITORIAL MISSION
+        ========================================= -->
+
+        <section class="bg-paper border-b border-line">
+
+            <div class="container-custom text-center py-16 md:py-24">
+
+                <p class="eyebrow text-accent mb-6">
+                    Our Purpose
+                </p>
+
+                <h2 class="font-display text-5xl md:text-7xl font-medium text-plum leading-tight max-w-4xl mx-auto">
+
+                    Celebrating women.
+
+                    <em class="block font-normal">
+                        Inspiring the next generation.
+                    </em>
+
+                </h2>
+
+                <p class="section-description max-w-2xl mx-auto mt-6">
+
+                    Through shared experiences and meaningful
+                    conversations, we create space for women
+                    in the specialty food industry to learn,
+                    grow, and inspire one another.
+
+                </p>
+
+                <div class="w-12 h-px bg-mauve mx-auto mt-8"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PRESS & MEDIA
+        ========================================= -->
+
+        <section id="press" class="press-section">
+
+            <div class="container-custom py-20 md:py-28">
+
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+
+                    <div>
+
+                        <p class="eyebrow text-accent mb-5">
+                            Press & Media
+                        </p>
+
+                        <h2 class="section-heading">
+                            In the Spotlight
+                        </h2>
+
+                        <p class="section-description max-w-xl mt-5">
+
+                            Explore articles, interviews, and media
+                            features about Odette D’Aniello,
+                            her entrepreneurial journey, and the
+                            businesses she has built.
+
+                        </p>
+
+                    </div>
+
+                    <span class="eyebrow text-muted">
+                        Media Collection
+                    </span>
+
+                </div>
+
+
+                <!-- Featured Press Article -->
+
+                <article class="press-feature grid md:grid-cols-2 mb-8">
+
+                    <div class="relative">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=85"
+                            alt="Newspapers and editorial publications"
+                            class="press-feature-image"
+                            loading="lazy"
+                        >
+
+                        <div class="absolute top-5 left-5 bg-paper px-4 py-3">
+
+                            <p class="eyebrow text-accent">
+                                Featured Press
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="p-8 md:p-12 lg:p-16 flex flex-col justify-center">
+
+                        <p class="press-publication">
+                            Publication Name
+                        </p>
+
+                        <p class="eyebrow text-accent mt-3">
+                            Article Placeholder
+                        </p>
+
+                        <h3 class="font-display text-4xl lg:text-5xl font-medium leading-tight mt-5">
+
+                            A Feature on Odette's Entrepreneurial Journey
+
+                        </h3>
+
+                        <p class="text-bodytext text-sm leading-7 mt-5">
+
+                            This space will highlight a featured
+                            article about Odette's career, leadership,
+                            and contributions to the specialty food
+                            and events industry.
+
+                        </p>
+
+                        <button type="button"
+                                class="text-link mt-7 self-start"
+                                data-press="Featured Press Article">
+
+                            Preview Article
+
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 text-accent"></i>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Additional Press Articles -->
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+                    <article class="press-card">
+
+                        <div class="card-image-wrapper">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=85"
+                                alt="Editorial newspaper"
+                                class="card-image"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <p class="eyebrow text-accent">
+                                Business Feature
+                            </p>
+
+                            <p class="press-publication mt-3">
+                                Publication Name
+                            </p>
+
+                            <h3 class="font-display text-3xl font-medium leading-tight mt-4">
+                                Women in Entrepreneurship
+                            </h3>
+
+                            <p class="text-muted text-xs mt-4 mb-6">
+                                Sample article placement
+                            </p>
+
+                            <div class="border-t border-line pt-5 mt-auto">
+
+                                <button type="button"
+                                        class="text-link"
+                                        data-press="Women in Entrepreneurship">
+
+                                    Preview Article
+
+                                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-accent"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="press-card">
+
+                        <div class="card-image-wrapper">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=85"
+                                alt="Food industry kitchen"
+                                class="card-image"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <p class="eyebrow text-accent">
+                                Industry Feature
+                            </p>
+
+                            <p class="press-publication mt-3">
+                                Publication Name
+                            </p>
+
+                            <h3 class="font-display text-3xl font-medium leading-tight mt-4">
+                                Behind the Specialty Food Business
+                            </h3>
+
+                            <p class="text-muted text-xs mt-4 mb-6">
+                                Sample article placement
+                            </p>
+
+                            <div class="border-t border-line pt-5 mt-auto">
+
+                                <button type="button"
+                                        class="text-link"
+                                        data-press="Behind the Specialty Food Business">
+
+                                    Preview Article
+
+                                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-accent"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="press-card">
+
+                        <div class="card-image-wrapper">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=85"
+                                alt="Podcast interview recording equipment"
+                                class="card-image"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <p class="eyebrow text-accent">
+                                Interview
+                            </p>
+
+                            <p class="press-publication mt-3">
+                                Publication Name
+                            </p>
+
+                            <h3 class="font-display text-3xl font-medium leading-tight mt-4">
+                                Conversations on Leadership and Growth
+                            </h3>
+
+                            <p class="text-muted text-xs mt-4 mb-6">
+                                Sample article placement
+                            </p>
+
+                            <div class="border-t border-line pt-5 mt-auto">
+
+                                <button type="button"
+                                        class="text-link"
+                                        data-press="Conversations on Leadership and Growth">
+
+                                    Preview Article
+
+                                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-accent"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             SUBSCRIBE SECTION
+        ========================================= -->
+
+        <section id="subscribe" class="newsletter-section">
+
+            <div class="newsletter-decoration -top-72 -right-32"></div>
+            <div class="newsletter-decoration -bottom-80 -left-32"></div>
+
+            <div class="container-custom relative py-20 md:py-28">
+
+                <div class="max-w-3xl mx-auto text-center">
+
+                    <div class="w-16 h-16 border border-white/30 rounded-full flex items-center justify-center mx-auto mb-7">
+
+                        <i data-lucide="mail" class="w-7 h-7 text-white"></i>
+
+                    </div>
+
+                    <p class="eyebrow text-rose">
+                        Join Our Community
+                    </p>
+
+                    <h2 class="section-heading mt-5">
+
+                        Something sweet
+
+                        <em class="block font-normal">
+                            in your inbox.
+                        </em>
+
+                    </h2>
+
+                    <p class="text-white text-sm md:text-base leading-8 max-w-xl mx-auto mt-7">
+
+                        Subscribe to Celebrity Gourmet Podcast and
+                        be the first to discover new episodes,
+                        inspiring stories from women in the bakery
+                        industry, entrepreneurial insights, and
+                        updates from Odette.
+
+                    </p>
+
+
+                    <!-- Newsletter Benefits -->
+
+                    <div class="flex flex-wrap justify-center gap-x-7 gap-y-4 mt-7 text-sm">
+
+                        <span class="inline-flex items-center gap-2">
+
+                            <i data-lucide="check" class="w-4 h-4 text-rose"></i>
+
+                            New Episodes
+
+                        </span>
+
+                        <span class="inline-flex items-center gap-2">
+
+                            <i data-lucide="check" class="w-4 h-4 text-rose"></i>
+
+                            Business Insights
+
+                        </span>
+
+                        <span class="inline-flex items-center gap-2">
+
+                            <i data-lucide="check" class="w-4 h-4 text-rose"></i>
+
+                            Inspiring Stories
+
+                        </span>
+
+                    </div>
+
+
+                    <!-- Newsletter Form -->
+
+                    <form id="newsletterForm"
+                          class="max-w-xl mx-auto mt-9">
+
+                        <div class="grid sm:grid-cols-2 gap-3">
+
+                            <input
+                                type="text"
+                                id="firstName"
+                                name="firstName"
+                                placeholder="First name"
+                                aria-label="First name"
+                                autocomplete="given-name"
+                                required
+                                class="newsletter-input"
+                            >
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Email address"
+                                aria-label="Email address"
+                                autocomplete="email"
+                                required
+                                class="newsletter-input"
+                            >
+
+                        </div>
+
+                        <button type="submit"
+                                class="newsletter-button w-full mt-3">
+
+                            Subscribe to Celebrity Gourmet
+
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                        </button>
+
+                        <p id="formStatus"
+                           class="text-xs text-white leading-6 mt-5"
+                           role="status">
+
+                            Preview form — no information is collected.
+
+                        </p>
+
+                    </form>
+
+
+                    <!-- Follow Podcast -->
+
+                    <div class="border-t border-white/20 mt-10 pt-8">
+
+                        <p class="eyebrow text-rose mb-5">
+                            Or Follow the Podcast
+                        </p>
+
+                        <div class="flex flex-wrap justify-center gap-6 text-sm">
+
+                            <button type="button"
+                                    data-platform="Spotify"
+                                    class="inline-flex items-center gap-2 hover:text-rose">
+
+                                <i data-lucide="headphones" class="w-5 h-5"></i>
+
+                                Spotify
+
+                            </button>
+
+                            <button type="button"
+                                    data-platform="Apple Podcasts"
+                                    class="inline-flex items-center gap-2 hover:text-rose">
+
+                                <i data-lucide="podcast" class="w-5 h-5"></i>
+
+                                Apple Podcasts
+
+                            </button>
+
+                            <button type="button"
+                                    data-platform="YouTube"
+                                    class="inline-flex items-center gap-2 hover:text-rose">
+
+                                <i data-lucide="youtube" class="w-5 h-5"></i>
+
+                                YouTube
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer-section">
+
+        <div class="container-custom py-16">
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] gap-12">
+
+                <!-- Brand -->
+
+                <div>
+
+                    <a href="#home">
+
+                        <div class="wordmark text-4xl font-medium">
+                            Celebrity Gourmet
+                        </div>
+
+                        <p class="eyebrow text-rose mt-2">
+                            The Podcast
+                        </p>
+
+                    </a>
+
+                    <p class="text-white/75 text-sm leading-7 mt-6 max-w-xs">
+
+                        Inspiring stories from women in the
+                        specialty bakery and dessert industry.
+
+                    </p>
+
+                    <p class="font-display text-2xl text-white mt-5">
+                        Hosted by Odette D’Aniello
+                    </p>
+
+                    <p class="text-white/70 text-xs leading-6 mt-2">
+
+                        Founder / CEO<br>
+                        Celebrity Gourmet Ventures Inc.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Explore -->
+
+                <div>
+
+                    <p class="eyebrow text-rose mb-6">
+                        Explore
+                    </p>
+
+                    <div class="flex flex-col gap-4 text-sm">
+
+                        <a href="#home" class="footer-link">Home</a>
+                        <a href="#episodes" class="footer-link">Episodes</a>
+                        <a href="#about" class="footer-link">About Odette</a>
+                        <a href="#brands" class="footer-link">Our Brands</a>
+                        <a href="#press" class="footer-link">Press & Media</a>
+                        <a href="#subscribe" class="footer-link">Subscribe</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Our Brands -->
+
+                <div>
+
+                    <p class="eyebrow text-rose mb-6">
+                        Our Brands
+                    </p>
+
+                    <div class="flex flex-col gap-4 text-sm">
+
+                        <a href="https://celebritycakestudio.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer-link inline-flex items-center gap-2">
+
+                            Celebrity Cake Studio
+
+                            <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+
+                        </a>
+
+                        <a href="https://dragonflycakes.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer-link inline-flex items-center gap-2">
+
+                            Dragonfly Cakes®
+
+                            <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+
+                        </a>
+
+                        <a href="https://himayagarden.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer-link inline-flex items-center gap-2">
+
+                            Himaya Garden
+
+                            <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Listen & Connect -->
+
+                <div>
+
+                    <p class="eyebrow text-rose mb-6">
+                        Listen & Connect
+                    </p>
+
+                    <div class="flex items-center gap-3">
+
+                        <button type="button"
+                                class="social-button"
+                                data-platform="Spotify"
+                                aria-label="Spotify">
+
+                            <i data-lucide="headphones" class="w-5 h-5"></i>
+
+                        </button>
+
+                        <button type="button"
+                                class="social-button"
+                                data-platform="Apple Podcasts"
+                                aria-label="Apple Podcasts">
+
+                            <i data-lucide="podcast" class="w-5 h-5"></i>
+
+                        </button>
+
+                        <button type="button"
+                                class="social-button"
+                                data-platform="YouTube"
+                                aria-label="YouTube">
+
+                            <i data-lucide="youtube" class="w-5 h-5"></i>
+
+                        </button>
+
+                    </div>
+
+                    <a href="https://celebritygourmet.com/"
+                       class="footer-link inline-block text-sm mt-6">
+
+                        celebritygourmet.com
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+
+            <div class="border-t border-white/20 mt-14 pt-7 flex flex-wrap items-center justify-between gap-4">
+
+                <p class="text-xs text-white/70">
+
+                    &copy; <span id="currentYear"></span>
+                    Celebrity Gourmet Ventures Inc.
+                    All rights reserved.
+
+                </p>
+
+                <a href="#home"
+                   class="footer-link text-xs flex items-center gap-2">
+
+                    Back to Top
+
+                    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         PREVIEW MODAL
+    ========================================= -->
+
+    <dialog id="previewModal"
+            aria-labelledby="modalTitle"
+            aria-describedby="modalDescription">
+
+        <form method="dialog" class="flex justify-end">
+
+            <button class="text-plum"
+                    aria-label="Close preview"
+                    autofocus>
+
+                <i data-lucide="x" class="w-6 h-6"></i>
+
+            </button>
+
+        </form>
+
+        <div class="text-center py-5">
+
+            <div class="w-16 h-16 rounded-full bg-rose text-accent flex items-center justify-center mx-auto mb-6">
+
+                <i data-lucide="sparkles" class="w-7 h-7"></i>
+
+            </div>
+
+            <p class="eyebrow text-accent">
+                Coming Soon
+            </p>
+
+            <h2 id="modalTitle"
+                class="font-display text-4xl font-medium leading-none my-5">
+            </h2>
+
+            <p id="modalDescription"
+               class="text-muted text-sm leading-7">
+            </p>
+
+            <button id="modalSubscribe"
+                    type="button"
+                    class="primary-button mt-7">
+
+                Get Notified
+
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+            </button>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+
+            /* =====================================
+               01. INITIALIZE ICONS
+            ===================================== */
+
+            function initializeIcons() {
+
+                if (window.lucide) {
+                    lucide.createIcons();
+                }
+
+            }
+
+            initializeIcons();
+
+
+            /* =====================================
+               02. COPYRIGHT YEAR
+            ===================================== */
+
+            document.getElementById("currentYear").textContent =
+                new Date().getFullYear();
+
+
+            /* =====================================
+               03. MOBILE NAVIGATION
+            ===================================== */
+
+            const menuButton =
+                document.getElementById("menuButton");
+
+            const mobileMenu =
+                document.getElementById("mobileMenu");
+
+            function setMobileMenu(isOpen) {
+
+                mobileMenu.hidden = !isOpen;
+
+                menuButton.setAttribute(
+                    "aria-expanded",
+                    String(isOpen)
+                );
+
+                menuButton.innerHTML = isOpen
+                    ? '<i data-lucide="x" class="w-7 h-7"></i>'
+                    : '<i data-lucide="menu" class="w-7 h-7"></i>';
+
+                initializeIcons();
+
+            }
+
+            menuButton.addEventListener("click", function () {
+
+                const isOpen =
+                    menuButton.getAttribute("aria-expanded") === "true";
+
+                setMobileMenu(!isOpen);
+
+            });
+
+            mobileMenu.querySelectorAll("a").forEach(function (link) {
+
+                link.addEventListener("click", function () {
+                    setMobileMenu(false);
+                });
+
+            });
+
+            document.addEventListener("keydown", function (event) {
+
+                if (
+                    event.key === "Escape" &&
+                    menuButton.getAttribute("aria-expanded") === "true"
+                ) {
+
+                    setMobileMenu(false);
+                    menuButton.focus();
+
+                }
+
+            });
+
+            window.matchMedia("(min-width: 1024px)")
+                .addEventListener("change", function (event) {
+
+                    if (event.matches) {
+                        setMobileMenu(false);
+                    }
+
+                });
+
+
+            /* =====================================
+               04. HERO ANIMATION CONTROL
+            ===================================== */
+
+            const heroSection =
+                document.getElementById("home");
+
+            const motionToggle =
+                document.getElementById("motionToggle");
+
+            let motionPaused = false;
+
+            motionToggle.addEventListener("click", function () {
+
+                motionPaused = !motionPaused;
+
+                heroSection.classList.toggle(
+                    "hero-motion-paused",
+                    motionPaused
+                );
+
+                const label = motionPaused
+                    ? "Resume background animation"
+                    : "Pause background animation";
+
+                motionToggle.setAttribute("aria-label", label);
+                motionToggle.setAttribute("title", label);
+
+                motionToggle.innerHTML = motionPaused
+                    ? '<i data-lucide="play" class="w-4 h-4"></i>'
+                    : '<i data-lucide="pause" class="w-4 h-4"></i>';
+
+                initializeIcons();
+
+            });
+
+
+            /* =====================================
+               05. EPISODE CATEGORY FILTERS
+            ===================================== */
+
+            const filterButtons =
+                document.querySelectorAll(".filter-button");
+
+            const episodeCards =
+                document.querySelectorAll(".episode-card");
+
+            const filterStatus =
+                document.getElementById("filterStatus");
+
+            filterButtons.forEach(function (button) {
+
+                button.addEventListener("click", function () {
+
+                    const selectedCategory = button.dataset.filter;
+
+                    let visibleCount = 0;
+
+                    filterButtons.forEach(function (item) {
+
+                        item.classList.remove("active");
+
+                        item.setAttribute(
+                            "aria-pressed",
+                            "false"
+                        );
+
+                    });
+
+                    button.classList.add("active");
+
+                    button.setAttribute(
+                        "aria-pressed",
+                        "true"
+                    );
+
+                    episodeCards.forEach(function (card) {
+
+                        const matchesCategory =
+                            selectedCategory === "All" ||
+                            card.dataset.category === selectedCategory;
+
+                        card.hidden = !matchesCategory;
+
+                        if (matchesCategory) {
+                            visibleCount++;
+                        }
+
+                    });
+
+                    filterStatus.textContent =
+                        "Showing " + visibleCount + " episodes.";
+
+                });
+
+            });
+
+
+            /* =====================================
+               06. DECORATIVE AUDIO WAVEFORM
+            ===================================== */
+
+            const waveform =
+                document.getElementById("featuredWaveform");
+
+            const waveformHeights = [
+                8, 12, 18, 10, 24, 32, 16, 28,
+                38, 24, 12, 20, 30, 36, 18, 10,
+                26, 34, 20, 14, 30, 38, 24, 16,
+                8, 20, 28, 36, 22, 14, 32, 24,
+                12, 18, 28, 20, 10, 24, 16, 8,
+                14, 26, 18, 12, 20, 10, 6, 12
+            ];
+
+            waveformHeights.forEach(function (height, index) {
+
+                const bar = document.createElement("span");
+
+                bar.style.height = height + "px";
+
+                bar.className =
+                    "flex-1 max-w-[5px] rounded-full";
+
+                bar.style.background =
+                    index % 3 === 0
+                        ? "#B32E6E"
+                        : index % 3 === 1
+                            ? "#C49AB6"
+                            : "#602BB6";
+
+                waveform.appendChild(bar);
+
+            });
+
+
+            /* =====================================
+               07. FEATURED COMPANIES SLIDER
+            ===================================== */
+
+            function initializeBrandSlider() {
+
+                const slider =
+                    document.getElementById("brandSlider");
+
+                if (!slider) return;
+
+                const track =
+                    document.getElementById("brandSliderTrack");
+
+                const slides = Array.from(
+                    slider.querySelectorAll(".brand-slide")
+                );
+
+                const dots =
+                    slider.querySelectorAll(".brand-slider-dot");
+
+                const tabs =
+                    slider.querySelectorAll(".brand-slider-tab");
+
+                const prevButton =
+                    document.getElementById("brandPrev");
+
+                const nextButton =
+                    document.getElementById("brandNext");
+
+                const status =
+                    document.getElementById("brandSliderStatus");
+
+                const viewport =
+                    slider.querySelector(".brand-slider-viewport");
+
+                const brandNames = [
+                    "Celebrity Cake Studio",
+                    "Dragonfly Cakes®",
+                    "Himaya Garden"
+                ];
+
+                const totalSlides = slides.length;
+
+                let currentIndex = 0;
+
+
+                /* Change Slide */
+
+                function goToSlide(index) {
+
+                    const nextIndex =
+                        (index + totalSlides) % totalSlides;
+
+                    const previousSlide =
+                        slides[currentIndex];
+
+                    if (
+                        nextIndex !== currentIndex &&
+                        previousSlide.contains(document.activeElement)
+                    ) {
+                        slider.focus({ preventScroll: true });
+                    }
+
+                    currentIndex = nextIndex;
+
+                    track.style.transform =
+                        `translateX(-${currentIndex * 100}%)`;
+
+                    slides.forEach(function (slide, i) {
+
+                        const isActive = i === currentIndex;
+
+                        slide.setAttribute(
+                            "aria-hidden",
+                            String(!isActive)
+                        );
+
+                        slide.inert = !isActive;
+
+                    });
+
+                    dots.forEach(function (dot, i) {
+
+                        const isActive = i === currentIndex;
+
+                        dot.classList.toggle("active", isActive);
+
+                        dot.setAttribute(
+                            "aria-pressed",
+                            String(isActive)
+                        );
+
+                    });
+
+                    tabs.forEach(function (tab, i) {
+
+                        const isActive = i === currentIndex;
+
+                        tab.classList.toggle("active", isActive);
+
+                        tab.setAttribute(
+                            "aria-pressed",
+                            String(isActive)
+                        );
+
+                    });
+
+                    status.textContent =
+                        `Showing ${brandNames[currentIndex]}, ` +
+                        `${currentIndex + 1} of ${totalSlides}.`;
+
+                }
+
+
+                /* Arrow Navigation */
+
+                function nextSlide() {
+                    goToSlide(currentIndex + 1);
+                }
+
+                function previousSlide() {
+                    goToSlide(currentIndex - 1);
+                }
+
+                prevButton.addEventListener(
+                    "click",
+                    previousSlide
+                );
+
+                nextButton.addEventListener(
+                    "click",
+                    nextSlide
+                );
+
+
+                /* Dot & Company Navigation */
+
+                slider.querySelectorAll("[data-brand-index]")
+                    .forEach(function (button) {
+
+                        button.addEventListener("click", function () {
+
+                            goToSlide(
+                                Number(button.dataset.brandIndex)
+                            );
+
+                        });
+
+                    });
+
+
+                /* Keyboard Navigation */
+
+                slider.addEventListener("keydown", function (event) {
+
+                    if (event.key === "ArrowRight") {
+
+                        event.preventDefault();
+                        nextSlide();
+
+                    }
+
+                    if (event.key === "ArrowLeft") {
+
+                        event.preventDefault();
+                        previousSlide();
+
+                    }
+
+                });
+
+
+                /* Mobile Swipe */
+
+                let touchStartX = 0;
+                let touchStartY = 0;
+                let touchStarted = false;
+
+                viewport.addEventListener("touchstart", function (event) {
+
+                    if (event.touches.length !== 1) {
+
+                        touchStarted = false;
+                        return;
+
+                    }
+
+                    touchStartX =
+                        event.changedTouches[0].screenX;
+
+                    touchStartY =
+                        event.changedTouches[0].screenY;
+
+                    touchStarted = true;
+
+                }, { passive: true });
+
+                viewport.addEventListener("touchcancel", function () {
+
+                    touchStarted = false;
+
+                }, { passive: true });
+
+                viewport.addEventListener("touchend", function (event) {
+
+                    if (!touchStarted) return;
+
+                    touchStarted = false;
+
+                    const touchEndX =
+                        event.changedTouches[0].screenX;
+
+                    const touchEndY =
+                        event.changedTouches[0].screenY;
+
+                    const distanceX =
+                        touchStartX - touchEndX;
+
+                    const distanceY =
+                        touchStartY - touchEndY;
+
+                    const swipeThreshold = 50;
+
+                    const isHorizontalSwipe =
+                        Math.abs(distanceX) > Math.abs(distanceY);
+
+                    if (
+                        isHorizontalSwipe &&
+                        Math.abs(distanceX) > swipeThreshold
+                    ) {
+
+                        if (distanceX > 0) {
+                            nextSlide();
+                        } else {
+                            previousSlide();
+                        }
+
+                    }
+
+                }, { passive: true });
+
+
+                /* Initialize First Slide */
+
+                goToSlide(0);
+
+            }
+
+            initializeBrandSlider();
+
+
+            /* =====================================
+               08. PREVIEW MODAL
+            ===================================== */
+
+            const previewModal =
+                document.getElementById("previewModal");
+
+            const modalTitle =
+                document.getElementById("modalTitle");
+
+            const modalDescription =
+                document.getElementById("modalDescription");
+
+            function openPreview(title, description) {
+
+                modalTitle.textContent = title;
+
+                modalDescription.textContent = description;
+
+                if (!previewModal.open) {
+                    previewModal.showModal();
+                }
+
+            }
+
+
+            /* =====================================
+               09. EPISODE PREVIEW BUTTONS
+            ===================================== */
+
+            document.querySelectorAll("[data-episode]")
+                .forEach(function (button) {
+
+                    button.addEventListener("click", function () {
+
+                        openPreview(
+                            button.dataset.episode,
+                            "This is a sample episode for the Celebrity Gourmet Podcast relaunch. Audio recordings and show notes will be available once the episode is released."
+                        );
+
+                    });
+
+                });
+
+
+            /* =====================================
+               10. PRESS ARTICLE PREVIEW
+            ===================================== */
+
+            document.querySelectorAll("[data-press]")
+                .forEach(function (button) {
+
+                    button.addEventListener("click", function () {
+
+                        openPreview(
+                            button.dataset.press,
+                            "This is a placeholder for a future press feature. The official publication, article title, and article link will be added once confirmed."
+                        );
+
+                    });
+
+                });
+
+
+            /* =====================================
+               11. PODCAST PLATFORM LINKS
+            ===================================== */
+
+            // Replace empty strings with official podcast URLs.
+
+            const podcastLinks = {
+                "Spotify": "",
+                "Apple Podcasts": "",
+                "YouTube": ""
+            };
+
+            document.querySelectorAll("[data-platform]")
+                .forEach(function (button) {
+
+                    button.addEventListener("click", function () {
+
+                        const platform = button.dataset.platform;
+
+                        const platformUrl = podcastLinks[platform];
+
+                        if (platformUrl) {
+
+                            window.open(
+                                platformUrl,
+                                "_blank",
+                                "noopener,noreferrer"
+                            );
+
+                        } else {
+
+                            openPreview(
+                                "Listen on " + platform,
+                                "The official Celebrity Gourmet Podcast listening links will be added for the relaunch."
+                            );
+
+                        }
+
+                    });
+
+                });
+
+
+            /* =====================================
+               12. MODAL SUBSCRIBE BUTTON
+            ===================================== */
+
+            document.getElementById("modalSubscribe")
+                .addEventListener("click", function () {
+
+                    previewModal.close();
+
+                    const reducedMotion = window.matchMedia(
+                        "(prefers-reduced-motion: reduce)"
+                    ).matches;
+
+                    document.getElementById("subscribe")
+                        .scrollIntoView({
+                            behavior: reducedMotion
+                                ? "auto"
+                                : "smooth"
+                        });
+
+                    document.getElementById("firstName")
+                        .focus({
+                            preventScroll: true
+                        });
+
+                });
+
+
+            /* =====================================
+               13. CLOSE MODAL ON BACKDROP CLICK
+            ===================================== */
+
+            previewModal.addEventListener("click", function (event) {
+
+                if (event.target === previewModal) {
+
+                    const rect =
+                        previewModal.getBoundingClientRect();
+
+                    const outside =
+                        event.clientX < rect.left ||
+                        event.clientX > rect.right ||
+                        event.clientY < rect.top ||
+                        event.clientY > rect.bottom;
+
+                    if (outside) {
+                        previewModal.close();
+                    }
+
+                }
+
+            });
+
+
+            /* =====================================
+               14. NEWSLETTER FORM DEMO
+            ===================================== */
+
+            const newsletterForm =
+                document.getElementById("newsletterForm");
+
+            const formStatus =
+                document.getElementById("formStatus");
+
+            newsletterForm.addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                const firstName =
+                    document.getElementById("firstName")
+                        .value.trim();
+
+                formStatus.textContent =
+                    "Thank you, " + firstName +
+                    "! This is a preview form. No information has been submitted or stored.";
+
+                newsletterForm.reset();
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
